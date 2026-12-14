@@ -4,17 +4,17 @@
 
 ## 下载
 
-最新版 **v1.1.5**（Windows 10 / 11，64 位）：
+最新版 **v1.1.6**（Windows 10 / 11，64 位）：
 
-**[⬇ MouseToMouse_Setup_1.1.5.exe](https://gitee.com/jiaozhong/mouse-to-mouse/releases/download/v1.1.5/MouseToMouse_Setup_1.1.5.exe)**
+**[⬇ MouseToMouse_Setup_1.1.6.exe](https://gitee.com/jiaozhong/mouse-to-mouse/releases/download/v1.1.6/MouseToMouse_Setup_1.1.6.exe)**
 
-- 文件大小：1,479,168 字节
-- SHA256：`2C8EBE14469845EEA4F1D0101088C118FBDE90F6AFCB638D6F1C945A2CA36C06`
+- 文件大小：1,479,680 字节
+- SHA256：`C9AFB1BC47A3DA6A9E76B8E41A607664AE2F20C6F3F89281F0A8689A250FFEFF`
 
 备用下载：
 
-- GitHub Release：<https://github.com/jiao-zhong/mouse-to-mouse/releases/tag/v1.1.5>
-- AtomGit 发行版：<https://gitcode.com/gcw_Hne6A2K0/mouse-to-mouse/releases/tag/v1.1.5>
+- GitHub Release：<https://github.com/jiao-zhong/mouse-to-mouse/releases/tag/v1.1.6>
+- AtomGit 发行版：<https://gitcode.com/gcw_Hne6A2K0/mouse-to-mouse/releases/tag/v1.1.6>
 
 ## 它是什么
 
@@ -34,14 +34,14 @@
 
 ## 安装
 
-1. 下载 `MouseToMouse_Setup_1.1.5.exe`
+1. 下载 `MouseToMouse_Setup_1.1.6.exe`
 2. 双击安装，默认装到 `%LOCALAPPDATA%\Programs\鼠标变鼠器`，不需要管理员权限
 3. 装完自动启动，托盘图标可退出 / 开机自启
 
 静默安装（批量部署用）：
 
 ```powershell
-MouseToMouse_Setup_1.1.5.exe /S
+MouseToMouse_Setup_1.1.6.exe /S
 ```
 
 卸载：运行安装目录下的 `卸载.exe`，或「设置 → 应用」里卸载。
@@ -61,6 +61,9 @@ MouseToMouse_Setup_1.1.5.exe /S
 </p>
 
 ## 版本历史
+
+### v1.1.6
+- 修复：浏览器或其他程序抢占置顶时猫会消失（浮窗被压到后面），现在每 0.5 秒重新拉回最上层
 
 ### v1.1.5
 - 新增「互动方式」二选一：捕食模式 / 温和模式
