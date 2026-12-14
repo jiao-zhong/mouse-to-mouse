@@ -4,17 +4,17 @@
 
 ## 下载
 
-最新版 **v1.1.4**（Windows 10 / 11，64 位）：
+最新版 **v1.1.5**（Windows 10 / 11，64 位）：
 
-**[⬇ MouseToMouse_Setup_1.1.4.exe](https://gitee.com/jiaozhong/mouse-to-mouse/releases/download/v1.1.4/MouseToMouse_Setup_1.1.4.exe)**
+**[⬇ MouseToMouse_Setup_1.1.5.exe](https://gitee.com/jiaozhong/mouse-to-mouse/releases/download/v1.1.5/MouseToMouse_Setup_1.1.5.exe)**
 
-- 文件大小：1,473,024 字节
-- SHA256：`636D0C5B17F2FC395C506E15CA4362DF9CD6736FA8CB19A1EAD07001A37C1564`
+- 文件大小：1,479,168 字节
+- SHA256：`2C8EBE14469845EEA4F1D0101088C118FBDE90F6AFCB638D6F1C945A2CA36C06`
 
 备用下载：
 
-- GitHub Release：<https://github.com/jiao-zhong/mouse-to-mouse/releases/tag/v1.1.4>
-- AtomGit 发行版：<https://gitcode.com/gcw_Hne6A2K0/mouse-to-mouse/releases>
+- GitHub Release：<https://github.com/jiao-zhong/mouse-to-mouse/releases/tag/v1.1.5>
+- AtomGit 发行版：<https://gitcode.com/gcw_Hne6A2K0/mouse-to-mouse/releases/tag/v1.1.5>
 
 ## 它是什么
 
@@ -25,21 +25,23 @@
 ## 功能
 
 - **灰鼠光标**：圆胖灰鼠造型，拖尾跟随，比系统箭头更好找
-- **追猎动画**：移动 → 猫追 → 停下伏地 → 挥爪 → 老鼠倒地
+- **互动方式二选一**：主界面和托盘都能切换，改完立刻生效
+  - 捕食模式：鼠标停稳后猫扑上来挠老鼠，带爪痕、老鼠倒地与血泊
+  - 温和模式：猫只跟着跑，鼠标一停就趴旁边睡，不扑不挠
 - **爪痕特效**：单次挥爪，三道白色抓痕渐隐
 - **猫的日常**：扑空后趴下打盹，隔一阵子自己醒
 - **纯本地运行**：不联网、不上传任何数据
 
 ## 安装
 
-1. 下载 `MouseToMouse_Setup_1.1.4.exe`
+1. 下载 `MouseToMouse_Setup_1.1.5.exe`
 2. 双击安装，默认装到 `%LOCALAPPDATA%\Programs\鼠标变鼠器`，不需要管理员权限
 3. 装完自动启动，托盘图标可退出 / 开机自启
 
 静默安装（批量部署用）：
 
 ```powershell
-MouseToMouse_Setup_1.1.4.exe /S
+MouseToMouse_Setup_1.1.5.exe /S
 ```
 
 卸载：运行安装目录下的 `卸载.exe`，或「设置 → 应用」里卸载。
@@ -59,6 +61,11 @@ MouseToMouse_Setup_1.1.4.exe /S
 </p>
 
 ## 版本历史
+
+### v1.1.5
+- 新增「互动方式」二选一：捕食模式 / 温和模式
+- 主界面新增单选按钮，托盘菜单同步可切换，设置会记住
+- 首次安装默认捕食模式
 
 ### v1.1.4
 - 新增扑击爪痕特效
