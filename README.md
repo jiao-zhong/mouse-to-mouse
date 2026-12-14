@@ -1,3 +1,14 @@
+# Mouse to Mouse / 鼠标变鼠器
+
+**English** — *Mouse to Mouse* turns the Windows mouse cursor into a grey mouse, with an orange kitten forever chasing behind it. Freeware desktop toy, single-file installer, no dependencies, system-tray menu, Windows 10/11 x64.
+
+- **Two interaction modes**: *pounce* (the kitten chases, crouches, then swipes — claw marks, the mouse tips over) and *gentle* (the kitten only follows and naps beside the cursor when it stops).
+- **Download v1.1.6**: <https://github.com/jiao-zhong/mouse-to-mouse/releases/tag/v1.1.6> — `MouseToMouse_Setup_1.1.6.exe`, 1,479,680 bytes, SHA256 `C9AFB1BC47A3DA6A9E76B8E41A607664AE2F20C6F3F89281F0A8689A250FFEFF`
+- **Install**: run the installer (silent switch `/S`). Files go to `%LOCALAPPDATA%\Programs\鼠标变鼠器` and the pet script to `%LOCALAPPDATA%\MouseCatPet`. Uninstall with `卸载.exe /S` or Windows "Apps & features".
+- **Requirements**: Windows 10/11 x64. No .NET download needed, no service, no network access.
+- **Note**: the application UI is currently Simplified Chinese only.
+
+---
 # 鼠标变鼠器
 
 一只灰色小老鼠代替你的鼠标指针，身后总有一只追不上的小橘猫。桌面上的小工具，装上就有猫。
@@ -81,3 +92,4 @@ MouseToMouse_Setup_1.1.6.exe /S
 
 ### v1.0
 - 首个版本：灰鼠光标 + 橘猫桌宠
+
