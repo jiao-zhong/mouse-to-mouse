@@ -11,6 +11,11 @@
 - 文件大小：1,473,024 字节
 - SHA256：`636D0C5B17F2FC395C506E15CA4362DF9CD6736FA8CB19A1EAD07001A37C1564`
 
+备用下载：
+
+- GitHub Release：<https://github.com/jiao-zhong/mouse-to-mouse/releases/tag/v1.1.4>
+- AtomGit 发行版：<https://gitcode.com/gcw_Hne6A2K0/mouse-to-mouse/releases>
+
 ## 它是什么
 
 把系统鼠标指针换成一只灰色小老鼠；鼠标一动，橘猫就从后面追上来，鼠标停下它就伏地蓄力，再动就扑上来挥爪，挨了爪子的小老鼠翻倒、留一道血迹，猫也跟着趴下睡一会儿。
@@ -45,6 +50,14 @@ MouseToMouse_Setup_1.1.4.exe /S
 - .NET Framework 4.0 及以上（Win10 自带）
 - 屏幕分辨率 1280×720 以上体验更佳
 
+## 赞助
+
+软件免费，没有广告，也不会加内购。如果这只猫让你笑了一下，可以请作者喝杯茶，完全自愿。
+
+<p align="center">
+  <img src="assets/donate-wechat.png" alt="微信赞赏码" width="360">
+</p>
+
 ## 版本历史
 
 ### v1.1.4
@@ -58,10 +71,3 @@ MouseToMouse_Setup_1.1.4.exe /S
 
 ### v1.0
 - 首个版本：灰鼠光标 + 橘猫桌宠
-
-## 关于
-
-个人开发的小玩意，免费使用。
-
-- 作者：焦众
-- 问题反馈：在本仓库提 [Issues](https://gitee.com/jiaozhong/mouse-to-mouse/issues)
